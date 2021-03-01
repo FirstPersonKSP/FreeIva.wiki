@@ -5,6 +5,7 @@
   * [Hatch](#hatch)
     + [HideWhenOpen](#hidewhenopen)
     + [InternalCollider](#internalcollider-1)
+  * [PropHatch](#prophatch)
   * [HideInternalMesh](#hideinternalmesh)
 
 # PropHatchAnimated
@@ -92,6 +93,22 @@ name | string | The name of the mesh to be hidden.
 ### InternalCollider
 Same as the higher-level InternalCollider above, but is disabled when the hatch is opened and reenabled when it is closed.
 alwaysVisible | bool | Whether to show the collider in game, as an untextured object. Can be used to fill gaps, e.g. between parts when hatches are open.
+
+## PropHatch
+A hatch that uses one or more props to show the hatch being open or closed.
+Name | Type | Notes
+---- | ---- | ----
+propIndex | int | The index of the closed hatch prop in the part. Mandatory.
+closedPropName | string | The name of the prop which shows the hatch as closed.
+openPropName | string | The name of the prop which shows the hatch as open, e.g. an emtpty door frame. Optional.
+attachNodeId | string | Used to determine the attached part and allow visibility into it if it also has an opened hatch.
+position | Vector3 | 
+scale | Vector3 | 
+rotation | Vector3 | 
+HatchOpenSoundFile | | See above. 
+HatchCloseSoundFile | | See above. 
+HideWhenOpen | | See above.
+InternalCollider | | See above.
 
 ## HideInternalMesh
 Used to make a given MeshRenderer in an IVA invisible.
