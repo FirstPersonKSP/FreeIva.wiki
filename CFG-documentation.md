@@ -1,3 +1,12 @@
+- [PropHatchAnimated](#prophatchanimated)
+  * [depthMask](#depthmask)
+- [ModuleFreeIva](#modulefreeiva)
+  * [InternalCollider](#internalcollider)
+  * [Hatch](#hatch)
+    + [HideWhenOpen](#hidewhenopen)
+    + [InternalCollider](#internalcollider-1)
+  * [HideInternalMesh](#hideinternalmesh)
+
 # PropHatchAnimated
 This internal module is currently the best method of implementing a hatch. These support custom user interaction, animations for unlocking and opening, sounds and depth masks. For example, a player could click on a lever to unlock the hatch, with the lever animating to the unlocked position. The player could then click on a handle to open the hatch, with the hatch animating to the open position. The player could then do the reverse to close and lock the hatch.
 This should be added to the CFG file of the PROP that contains the hatch, e.g.
