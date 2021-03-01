@@ -1,5 +1,3 @@
-
-## Controls
 These can be customised by editing FreeIva\settings.cfg.
 
 This uses the Unity standard names, so if you want to use buttons on joysticks, mice or other hardware, see here for the list of correct names: http://docs.unity3d.com/ScriptReference/KeyCode.html
