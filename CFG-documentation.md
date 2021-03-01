@@ -32,6 +32,8 @@ Name | Type | Notes
 openAnimationName | string | Animation that is triggered when the player opens the hatch. The hatch door collider should be moved by this. On closing the hatch, the animation is played in reverse.
 animationStartsOpened | bool | Whether the starting point of the open animation should be reversed.
 openTriggerTransform | string | The name of the trigger collider that the player should click on to trigger the hatch to be opened.
+HatchOpenSoundFile | string | The filename and path from the GameData directory to a sound that should be played when the hatch is opening, e.g. "FreeIva/Sounds/HatchOpen". This should not include the file extension. Optional.
+HatchCloseSoundFile | string | The filename and path from the GameData directory to a sound that should be played when the hatch is closing, e.g. "FreeIva/Sounds/HatchClose". This should not include the file extension. Optional.
 unlockAnimationName | string | Animation that is triggered when the player unlocks the hatch. Optional. On locking the hatch, the animation is played in reverse.
 unlockTriggerTransform | string | The name of the trigger collider that the player should click on to trigger the unlock animation to be played.
 animationStartsUnlocked | bool | Whether the starting point of the unlock animation should be reversed.
