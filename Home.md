@@ -1,7 +1,9 @@
 Welcome to the FreeIva wiki!
 
 # For Players
-[[Controls|controls]]
+* [[Installation|Installation]]
+* [[Controls|Controls]]
 
 # For Modders
-[[CFG Documentation|cfg-documentation]]
+* [[Getting Started|getting-started]]
+* [[CFG Documentation|cfg-documentation]]
