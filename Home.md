@@ -4,4 +4,4 @@ Welcome to the FreeIva wiki!
 [[Controls|controls]]
 
 # For Modders
-[[CFG Documentation|cfg-documentation
+[[CFG Documentation|cfg-documentation]]
