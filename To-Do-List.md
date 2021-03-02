@@ -9,7 +9,7 @@
 - [X] Mk1FuselageStructural - Required new collision system
 - [ ] dockingPortLateral
 
-# Mk 2
+## Mk 2
 - [ ] mk2Cockpit.Standard - Partial
 - [ ] mk2Cockpit.Inline
 - [ ] mk2CrewCabin
@@ -38,7 +38,7 @@
 - [X] Mk1FuselageStructural
 - [ ] dockingPortLateral
 
-# Mk 2
+## Mk 2
 - [ ] mk2Cockpit.Standard
 - [ ] mk2Cockpit.Inline
 - [ ] mk2CrewCabin
