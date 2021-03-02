@@ -1,5 +1,5 @@
 # Colliders
-## 1.25m
+#### 1.25m
 - [ ] mk1pod.v2
 - [ ] landerCabinSmall
 - [ ] stationHub
@@ -9,27 +9,27 @@
 - [X] Mk1FuselageStructural - Required new collision system
 - [ ] dockingPortLateral
 
-## Mk 2
+#### Mk 2
 - [ ] mk2Cockpit.Standard - Partial
 - [ ] mk2Cockpit.Inline
 - [ ] mk2CrewCabin
 - [ ] mk2DockingPort
 - [ ] mk2CargoBayS - Required new collision system
 
-## 2.5m
+#### 2.5m
 - [X] cupola
 - [ ] mk1-3pod
 - [X] Large.Crewed.Lab
 - [X] crewCabin
 - [ ] mk2LanderCabin.v2
 
-## Mk 3
+#### Mk 3
 - [ ] mk3Cockpit.Shuttle - :(
 - [ ] mk3CrewCabin
 - [ ] mk3CargoBay - Required new collision system
 
 # IVAs
-## 1.25m
+#### 1.25m
 - [ ] landerCabinSmall - Needs a hatch prop (smaller than standard size?)
 - [ ] stationHub
 - [X] Mark1Cockpit
@@ -38,21 +38,21 @@
 - [X] Mk1FuselageStructural
 - [ ] dockingPortLateral
 
-## Mk 2
+#### Mk 2
 - [ ] mk2Cockpit.Standard
 - [ ] mk2Cockpit.Inline
 - [ ] mk2CrewCabin
 - [ ] mk2DockingPort
 - [ ] mk2CargoBayS
 
-## 2.5m
+#### 2.5m
 - [ ] cupola
 - [ ] mk1-3pod
 - [ ] Large.Crewed.Lab
 - [ ] crewCabin
 - [ ] mk2LanderCabin.v2
 
-## Mk 3
+#### Mk 3
 - [ ] mk3Cockpit.Shuttle
 - [ ] mk3CrewCabin
 - [ ] mk3CargoBay
