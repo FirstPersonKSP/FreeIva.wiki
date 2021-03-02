@@ -1,7 +1,7 @@
 Welcome to the FreeIva wiki!
 
 # Roadmap
-[[To do list|TODO]]
+[[To do list|To-Do-List]]
 
 # For Players
 * [[Installation|Installation]]
