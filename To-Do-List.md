@@ -1,4 +1,18 @@
-# Colliders
+# Roadmap
+- [X] Remove experimental (scope creep) features, general cleanup.
+- [X] Set gravity forces correctly.
+- [ ] Redo collision setup to be world space instead of IVA space.
+* Simplify setup for everything else.
+* Allow collision with terrain, non-IVA parts, and hollow parts.
+- [ ] Give kerbals legs.
+- [ ] Fix errors on setting up multiple instances of the same part.
+- [ ] Create colliders for stock parts.
+- [ ] Set up hatches for stock parts.
+- [ ] Fix IVA crew transfer.
+- [ ] Create depth masks for stock parts.
+- [ ] Create missing stock IVAs.
+
+# Collider setup
 #### 1.25m
 - [ ] mk1pod.v2
 - [ ] landerCabinSmall
@@ -24,7 +38,7 @@
 - [ ] mk2LanderCabin.v2
 
 #### Mk 3
-- [ ] mk3Cockpit.Shuttle - :(
+- [ ] mk3Cockpit.Shuttle - [Mk3 Shuttle Mid-Deck IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/158386-13-mk3-shuttle-mid-deck-iva) is a nice drop in replacement for this. Target that instead?
 - [ ] mk3CrewCabin
 - [ ] mk3CargoBay - Required new collision system
 
