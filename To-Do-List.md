@@ -62,7 +62,7 @@
 #### 2.5m
 - [X] cupola
 - [ ] mk1-3pod
-- [ ] Large.Crewed.Lab
+- [X] Large.Crewed.Lab
 - [X] crewCabin
 - [ ] mk2LanderCabin.v2
 
