@@ -42,6 +42,34 @@
 - [ ] mk3CrewCabin
 - [ ] mk3CargoBay - Required new collision system
 
+# Depth Masks
+#### 1.25m
+- [ ] mk1pod.v2
+- [ ] landerCabinSmall
+- [ ] stationHub - New
+- [ ] Mark1Cockpit
+- [ ] Mark2Cockpit
+- [ ] MK1CrewCabin
+- [ ] dockingPortLateral
+
+#### Mk 2
+- [ ] mk2Cockpit.Standard
+- [ ] mk2Cockpit.Inline
+- [ ] mk2CrewCabin
+- [ ] mk2DockingPort
+- [ ] mk2CargoBayS
+
+#### 2.5m
+- [X] cupola
+- [ ] mk1-3pod
+- [ ] Large.Crewed.Lab
+- [X] crewCabin
+- [ ] mk2LanderCabin.v2
+
+#### Mk 3
+- [ ] mk3Cockpit.Shuttle 
+- [ ] mk3CrewCabin
+
 # IVAs
 #### 1.25m
 - [ ] landerCabinSmall - Needs a hatch prop (smaller than standard size?)
