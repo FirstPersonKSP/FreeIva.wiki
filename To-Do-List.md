@@ -1,15 +1,16 @@
 # Roadmap
 - [X] Remove experimental (scope creep) features, general cleanup.
 - [X] Set gravity forces correctly.
+- [ ] Fix MeshHatch not working properly.
+- [ ] Set up hatches for stock parts.
+- [ ] Create colliders for stock parts.
+- [ ] Give kerbals legs.
+- [ ] Create depth masks for stock parts.
 - [ ] Redo collision setup to be world space instead of IVA space.
 * Simplify setup for everything else.
 * Allow collision with terrain, non-IVA parts, and hollow parts.
-- [ ] Give kerbals legs.
 - [ ] Fix errors on setting up multiple instances of the same part.
-- [ ] Create colliders for stock parts.
-- [ ] Set up hatches for stock parts.
 - [ ] Fix IVA crew transfer.
-- [ ] Create depth masks for stock parts.
 - [ ] Create missing stock IVAs.
 
 # Collider setup
