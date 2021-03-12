@@ -5,6 +5,7 @@
 - [ ] Set up hatches for stock parts.
 - [ ] Create colliders for stock parts.
 - [ ] Give kerbals legs.
+- [ ] Implement jumping.
 - [ ] Create depth masks for stock parts.
 - [ ] Redo collision setup to be world space instead of IVA space.
 * Simplify setup for everything else.
