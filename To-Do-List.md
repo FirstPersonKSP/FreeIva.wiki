@@ -3,6 +3,7 @@
 - [X] Set gravity forces correctly.
 - [ ] Fix MeshHatch not working properly.
 - [ ] Set up hatches for stock parts.
+- [ ] Fix errors on setting up multiple instances of the same part.
 - [ ] Create colliders for stock parts.
 - [ ] Give kerbals legs.
 - [ ] Implement jumping.
@@ -10,7 +11,6 @@
 - [ ] Redo collision setup to be world space instead of IVA space.
 * Simplify setup for everything else.
 * Allow collision with terrain, non-IVA parts, and hollow parts.
-- [ ] Fix errors on setting up multiple instances of the same part.
 - [ ] Fix IVA crew transfer.
 - [ ] Create missing stock IVAs.
 
