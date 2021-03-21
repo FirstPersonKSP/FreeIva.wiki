@@ -2,6 +2,8 @@
 - [X] Remove experimental (scope creep) features, general cleanup.
 - [X] Set gravity forces correctly.
 - [X] Fix MeshHatch not working properly.
+- [ ] Fix colliders sometimes failing to work.
+- [ ] Fix returning to seat.
 - [ ] Set up hatches for stock parts.
 - [X] Fix errors on setting up multiple instances of the same part.
 - [ ] Create colliders for stock parts.
