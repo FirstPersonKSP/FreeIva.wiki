@@ -1,9 +1,9 @@
 # Roadmap
 - [X] Remove experimental (scope creep) features, general cleanup.
 - [X] Set gravity forces correctly.
-- [ ] Fix MeshHatch not working properly.
+- [X] Fix MeshHatch not working properly.
 - [ ] Set up hatches for stock parts.
-- [ ] Fix errors on setting up multiple instances of the same part.
+- [X] Fix errors on setting up multiple instances of the same part.
 - [ ] Create colliders for stock parts.
 - [ ] Give kerbals legs.
 - [ ] Implement jumping.
