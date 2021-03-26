@@ -1,20 +1,19 @@
 # Roadmap
-- [X] Remove experimental (scope creep) features, general cleanup.
-- [X] Set gravity forces correctly.
-- [X] Fix MeshHatch not working properly.
+- [ ] Fix gravity changing direction for moving vessels.
+- [ ] Fix colliders being one-way (likely caused by double colliders).
 - [ ] Fix colliders sometimes failing to work.
+- [ ] Fix PropHatch spawning open hatch frames on startup and at the wrong angle.
 - [ ] Fix returning to seat.
 - [ ] Set up hatches for stock parts.
-- [X] Fix errors on setting up multiple instances of the same part.
 - [ ] Create colliders for stock parts.
 - [ ] Give kerbals legs.
-- [ ] Implement jumping.
+- [ ] Implement jumping. - **In progress**
 - [ ] Create depth masks for stock parts.
-- [ ] Redo collision setup to be world space instead of IVA space.
-* Simplify setup for everything else.
-* Allow collision with terrain, non-IVA parts, and hollow parts.
+- [ ] Set up colliders for IVA-less parts. - **In progress**
 - [ ] Fix IVA crew transfer.
-- [ ] Create missing stock IVAs.
+- [ ] Create missing stock IVAs. - **In progress**
+- [ ] Disable camera colliders when in free IVA mode.
+- [ ] Create custom stockalike animated hatches.
 
 # Collider setup
 #### 1.25m
@@ -77,7 +76,7 @@
 # IVAs
 #### 1.25m
 - [ ] landerCabinSmall - Needs a hatch prop (smaller than standard size?)
-- [ ] stationHub
+- [ ] stationHub - **In progress**
 - [X] Mark1Cockpit
 - [X] Mark2Cockpit
 - [X] MK1CrewCabin
