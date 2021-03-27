@@ -74,6 +74,9 @@
 - [ ] mk3Cockpit.Shuttle 
 - [ ] mk3CrewCabin
 
+#### All other stock parts
+- [ ] Todo
+
 # IVAs
 #### 1.25m
 - [ ] landerCabinSmall - Needs a hatch prop (smaller than standard size?)
