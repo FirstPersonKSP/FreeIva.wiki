@@ -1,5 +1,6 @@
 # Roadmap
 - [ ] Fix gravity changing direction for moving vessels.
+- [ ] Fix gravity camera orientation changing when jumping or moving up slopes.
 - [ ] Fix colliders being one-way (likely caused by double colliders).
 - [ ] Fix colliders sometimes failing to work.
 - [ ] Fix PropHatch spawning open hatch frames on startup and at the wrong angle.
