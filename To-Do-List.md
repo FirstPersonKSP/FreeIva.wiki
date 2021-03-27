@@ -14,6 +14,7 @@
 - [ ] Create missing stock IVAs. - **In progress**
 - [ ] Disable camera colliders when in free IVA mode.
 - [ ] Create custom stockalike animated hatches.
+- [ ] Create depth masks for **all** stock non-IVA parts. This will stop you from e.g. being able to see windows through solid parts that they are far beind.
 
 # Collider setup
 #### 1.25m
