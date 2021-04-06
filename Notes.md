@@ -1,4 +1,5 @@
 ## Kerbal EVA
+KSP 1.11.1
 ### Male Kerbals
 
 #### Bones in body01: 25
