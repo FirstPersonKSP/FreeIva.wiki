@@ -1,6 +1,44 @@
 ### Kerbal EVA
 #### Male Kerbals
-MeshRenderers: 3
+
+#####Bones: 25
+* bn_spA01
+* bn_l_hip01
+* bn_l_knee_a01
+* bn_l_knee_b01
+* bn_l_foot01
+* bn_l_ball01
+* bn_r_hip01
+* bn_r_knee_a01
+* bn_r_knee_b01
+* bn_r_foot01
+* bn_r_ball01
+* bn_spB01
+* bn_spc01
+* bn_spD01
+* bn_helmet01
+* bn_l_shld01
+* bn_l_arm01 1
+* bn_l_elbow_a01
+* bn_l_elbow_b01
+* bn_l_wrist01
+* bn_l_mid_a01
+* bn_l_mid_b01
+* bn_l_thumb_a01
+* bn_l_thumb_b01
+* bn_l_thumb_c01
+* bn_r_shld01
+* bn_r_arm01 1
+* bn_r_elbow_a01
+* bn_r_elbow_b01
+* bn_r_wrist01
+* bn_r_mid_a01
+* bn_r_mid_b01
+* bn_r_thumb_a01
+* bn_r_thumb_b01
+* bn_r_thumb_c01
+
+#####MeshRenderers: 3
 
 | Transform name | Transform parent | Material | Shader | Notes |
 | :------------- | :--------------- | :------- | :----- | :---- |
@@ -8,7 +46,7 @@ MeshRenderers: 3
 | base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
 | collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
 
-SkinnedMeshRenderers: 42
+#####SkinnedMeshRenderers: 42
 
 | Transform name | Material | Shader | Notes |
 | :--- | :---------- | :----- | :---- |
@@ -56,7 +94,7 @@ SkinnedMeshRenderers: 42
 | thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
 
 #### Female Kerbals
-MeshRenderers: 3
+#####MeshRenderers: 3
 
 | Transform name | Transform parent | Material | Shader | Notes |
 | :------------- | :--------------- | :------- | :----- | :---- |
@@ -64,7 +102,7 @@ MeshRenderers: 3
 | base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
 | collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
 
-SkinnedMeshRenderers: 43
+#####SkinnedMeshRenderers: 43
 Extra transform for the pony tail. EVA jetpack controls and control arms are white vs grey for male kerbals.
 
 | Transform name | Material | Shader | Notes |
