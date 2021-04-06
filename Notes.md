@@ -1,5 +1,13 @@
 ### Kerbal EVA
 #### Male Kerbals
+MeshRenderers: 3
+
+| Transform name | Transform parent | Material | Shader | Notes |
+| :------------- | :--------------- | :------- | :----- | :---- |
+| kbEVA_flagDecals | jetpack01 > model01 | flagSurface | Legacy Shaders/Transparent/Diffuse | Flag decal on the left side of the EVA jetpack |
+| base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
+| collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
+
 SkinnedMeshRenderers: 42
 
 | Transform name | Material | Shader | Notes |
@@ -48,6 +56,14 @@ SkinnedMeshRenderers: 42
 | thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
 
 #### Female Kerbals
+MeshRenderers: 3
+
+| Transform name | Transform parent | Material | Shader | Notes |
+| :------------- | :--------------- | :------- | :----- | :---- |
+| kbEVA_flagDecals | jetpack01 > model01 | flagSurface | Legacy Shaders/Transparent/Diffuse | Flag decal on the left side of the EVA jetpack |
+| base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
+| collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
+
 SkinnedMeshRenderers: 43
 Extra transform for the pony tail. EVA jetpack controls and control arms are white vs grey for male kerbals.
 
@@ -96,9 +112,6 @@ Extra transform for the pony tail. EVA jetpack controls and control arms are whi
 | thruster_r07 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right right-facing thruster of the EVA jetpack (translate left/roll anticlockwise) |
 | thruster_r08 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right upward-facing thruster of the EVA jetpack (translate downwards/roll anticlockwise) |
 | thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
-
-Not found on the KerbalEVA part: Flag transform, Personal Parachute.
-
 
 ### Useful links
 NecroBones' _KSP Blender Fuel-Tank Example Demo_: how to create and texture a part in Blender:
