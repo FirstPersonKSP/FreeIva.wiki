@@ -1,8 +1,8 @@
 ## Kerbal EVA
 ### Male Kerbals
 
-#### Bones: 25
-* bn_spA01
+#### Bones in body01: 25
+* bn_spA01 - Root bone
 * bn_l_hip01
 * bn_l_knee_a01
 * bn_l_knee_b01
@@ -13,7 +13,7 @@
 * bn_r_knee_b01
 * bn_r_foot01
 * bn_r_ball01
-* bn_spB01
+* bn_spB01 - Root bone for neck ring
 * bn_spc01
 * bn_spD01
 * bn_helmet01
