@@ -1,8 +1,3 @@
-### Useful links
-NecroBones' _KSP Blender Fuel-Tank Example Demo_: how to create and texture a part in Blender:
-
-https://www.youtube.com/watch?v=gtrUBkpMRRc
-
 ### Kerbal EVA
 #### Generic male Kerbal
 SkinnedMeshRenderers: 42
@@ -53,3 +48,9 @@ SkinnedMeshRenderers: 42
 | thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
 
 Not found on the KerbalEVA part: Flag transform, Personal Parachute.
+
+
+### Useful links
+NecroBones' _KSP Blender Fuel-Tank Example Demo_: how to create and texture a part in Blender:
+
+https://www.youtube.com/watch?v=gtrUBkpMRRc
