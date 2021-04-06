@@ -1,4 +1,55 @@
-# Useful links
+### Useful links
 NecroBones' _KSP Blender Fuel-Tank Example Demo_: how to create and texture a part in Blender:
 
 https://www.youtube.com/watch?v=gtrUBkpMRRc
+
+### Kerbal EVA
+#### Generic male Kerbal
+SkinnedMeshRenderers: 42
+
+| Transform name | Material | Shader | Notes |
+| :--- | :---------- | :----- | :---- |
+| body01 | orangeSuite_diffuse | KSP/Bumped Specular | Everything below the neck. Suit was white in testing. |
+| neckRing | orangeSuite_diffuse | KSP/Bumped Specular | | |
+| eyeballLeft | mat_eyeballs | Legacy Shaders/Diffuse | White of the eye only |
+| eyeballRight | mat_eyeballs | Legacy Shaders/Diffuse | White of the eye only |
+| headMesh02 | kerbalHead | Mobile/Diffuse | All of the head other than the eyes and teeth |
+| pupilLeft | mat_eyes01 | Legacy Shaders/Diffuse | | |
+| pupilRight | mat_eyes01 | Legacy Shaders/Diffuse | | |
+| upTeeth01 | kerbalHead | Mobile/Diffuse | Lower teeth |
+| upTeeth02 | kerbalHead | Mobile/Diffuse | Upper teeth |
+| helmet | orangeSuite_diffuse | KSP/Bumped Specular | Excluding glass and flares for lights |
+| visor | pasted_visor | Standard (Specular setup) | |
+| arm_l_arm_a01 | EVAjetpack | KSP/Emissive/Bumped Specular | The rear arm of the left EVA jetpack controls |
+| arm_l_arm_b01 | EVAjetpack | KSP/Emissive/Bumped Specular | The front arm of the left EVA jetpack controls |
+| arm_l_handle01 | EVAjetpack | KSP/Emissive/Bumped Specular | The box the joystick of the left hand of the EVA jetpack sticks out of |
+| arm_l_handleCtrl01 | EVAjetpack | KSP/Emissive/Bumped Specular | The joystick of the left hand of the EVA jetpack |
+| arm_l_pivotA01 | EVAjetpack | KSP/Emissive/Bumped Specular | The hinge pin connecting the left rear arm of the EVA jetpack to the main jetpack body |
+| arm_r_arm_a01 | EVAjetpack | KSP/Emissive/Bumped Specular | The rear arm of the right EVA jetpack controls |
+| arm_r_arm_b01 | EVAjetpack | KSP/Emissive/Bumped Specular | The front arm of the right EVA jetpack controls |
+| arm_l_handle01 | EVAjetpack | KSP/Emissive/Bumped Specular | The box the joystick of the right hand of the EVA jetpack sticks out of |
+| arm_l_handleCtrl01 | EVAjetpack | KSP/Emissive/Bumped Specular | The joystick of the right hand of the EVA jetpack |
+| arm_l_pivotA01 | EVAjetpack | KSP/Emissive/Bumped Specular | The hinge pin connecting the right rear arm of the EVA jetpack to the main EVA jetpack body |
+| jetpack_base01 | EVAjetpack | KSP/Emissive/Bumped Specular | The main body of the EVA jetpack |
+| tank1 | EVAjetpack | KSP/Emissive/Bumped Specular | Left vertical-facing tank of EVA jetpack |
+| tank2 | EVAjetpack | KSP/Emissive/Bumped Specular | Centre vertical-facing tank of EVA jetpack |
+| thruster_l01 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower left left-facing thruster of the EVA jetpack (translate right/roll anticlockwise) |
+| thruster_l02 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower left rear-facing thruster of the EVA jetpack (translate forward/pitch up) |
+| thruster_l03 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower left downward-facing thruster of the EVA jetpack (translate upwards/roll clockwise) |
+| thruster_l04 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower left forward-facing thruster of the EVA jetpack (translate backwards/pitch down) |
+| thruster_l05 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper left rear-facing thruster of the EVA jetpack (translate forward/pitch down) |
+| thruster_l06 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper left forward-facing thruster of the EVA jetpack (translate backwards/pitch up) |
+| thruster_l07 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper left left-facing thruster of the EVA jetpack (translate right/roll clockwise) |
+| thruster_l08 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper left upward-facing thruster of the EVA jetpack (translate downwards/roll anticlockwise) |
+| thruster_l09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper left downward/left-facing thruster of the EVA jetpack (translate upwards/roll clockwise) |
+| thruster_r01 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower right right-facing thruster of the EVA jetpack (translate left/roll clockwise) |
+| thruster_r02 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower right downward-facing thruster of the EVA jetpack (translate upwards/roll anticlockwise) |
+| thruster_r03 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower right rear-facing thruster of the EVA jetpack (translate forward/pitch up) |
+| thruster_r04 | EVAjetpack | KSP/Emissive/Bumped Specular | Lower right forward-facing thruster of the EVA jetpack (translate backward/pitch down) |
+| thruster_r05 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right rear-facing thruster of the EVA jetpack (translate forwards/pitch down) |
+| thruster_r06 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right downward/right-facing thruster of the EVA jetpack (translate upwards/roll anticlockwise) |
+| thruster_r07 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right right-facing thruster of the EVA jetpack (translate left/roll anticlockwise) |
+| thruster_r08 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right upward-facing thruster of the EVA jetpack (translate downwards/roll anticlockwise) |
+| thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
+
+Not found on the KerbalEVA part: Flag transform, Personal Parachute.
