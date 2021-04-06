@@ -1,7 +1,7 @@
 ## Kerbal EVA
 ### Male Kerbals
 
-####Bones: 25
+#### Bones: 25
 * bn_spA01
 * bn_l_hip01
 * bn_l_knee_a01
@@ -38,7 +38,7 @@
 * bn_r_thumb_b01
 * bn_r_thumb_c01
 
-####MeshRenderers: 3
+#### MeshRenderers: 3
 
 | Transform name | Transform parent | Material | Shader | Notes |
 | :------------- | :--------------- | :------- | :----- | :---- |
@@ -46,7 +46,7 @@
 | base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
 | collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
 
-####SkinnedMeshRenderers: 42
+#### SkinnedMeshRenderers: 42
 
 | Transform name | Material | Shader | Notes |
 | :--- | :---------- | :----- | :---- |
@@ -94,7 +94,7 @@
 | thruster_r09 | EVAjetpack | KSP/Emissive/Bumped Specular | Upper right forward-facing thruster of the EVA jetpack (translate backward/pitch up) |
 
 ### Female Kerbals
-####MeshRenderers: 3
+#### MeshRenderers: 3
 
 | Transform name | Transform parent | Material | Shader | Notes |
 | :------------- | :--------------- | :------- | :----- | :---- |
@@ -102,7 +102,7 @@
 | base | EVAparachute > model | backpack_Diff | KSP/Bumped Specular | Personal parachute |
 | collider | EVAparachute > model | Default_Material | KSP/Scenery/Decal/Multiply | Invisible collider for the EVA parachute backpack. Has the depth of an extra backpack beyond the actual backpack |
 
-####SkinnedMeshRenderers: 43
+#### SkinnedMeshRenderers: 43
 Extra transform for the pony tail. EVA jetpack controls and control arms are white vs grey for male kerbals.
 
 | Transform name | Material | Shader | Notes |
