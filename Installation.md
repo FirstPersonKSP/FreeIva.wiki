@@ -3,4 +3,4 @@
 1. Download and install the latest version of ModuleManager from [https://forum.kerbalspaceprogram.com/index.php?/topic/50533-18x-110x-module-manager-414-july-7th-2020-locked-inside-edition/](https://forum.kerbalspaceprogram.com/index.php?/topic/50533-18x-110x-module-manager-414-july-7th-2020-locked-inside-edition/)
 
 # Uninstalling
-Delete the FreeIVA director inside GameData.
+Delete the FreeIVA directory inside GameData.
