@@ -19,32 +19,32 @@
 
 # Collider setup
 #### 1.25m
-- [ ] mk1pod.v2
-- [ ] landerCabinSmall
+- [x] mk1pod.v2
+- [x] landerCabinSmall
 - [ ] stationHub
-- [ ] Mark1Cockpit
+- [x] Mark1Cockpit
 - [X] Mark2Cockpit - Needs different layer due to camera colliders
-- [ ] MK1CrewCabin - Partial
+- [x] MK1CrewCabin - Partial
 - [X] Mk1FuselageStructural - Required new collision system
 - [ ] dockingPortLateral
 
 #### Mk 2
-- [ ] mk2Cockpit.Standard - Partial
-- [ ] mk2Cockpit.Inline
+- [x] mk2Cockpit.Standard - Partial
+- [x] mk2Cockpit.Inline
 - [ ] mk2CrewCabin
 - [ ] mk2DockingPort
 - [ ] mk2CargoBayS - Required new collision system
 
 #### 2.5m
 - [X] cupola
-- [ ] mk1-3pod
+- [x] mk1-3pod
 - [X] Large.Crewed.Lab
 - [X] crewCabin
-- [ ] mk2LanderCabin.v2
+- [x] mk2LanderCabin.v2
 
 #### Mk 3
-- [ ] mk3Cockpit.Shuttle - [Mk3 Shuttle Mid-Deck IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/158386-13-mk3-shuttle-mid-deck-iva) is a nice drop in replacement for this. Target that instead?
-- [ ] mk3CrewCabin
+- [x] mk3Cockpit.Shuttle - [Mk3 Shuttle Mid-Deck IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/158386-13-mk3-shuttle-mid-deck-iva) is a nice drop in replacement for this. Target that instead?
+- [x] mk3CrewCabin
 - [ ] mk3CargoBay - Required new collision system
 
 # Depth Masks
