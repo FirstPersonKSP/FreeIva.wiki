@@ -1,6 +1,6 @@
 When in a flight scene with a craft containing Kerbals, press C to switch to the internal view, then press Y to get out of your seat and explore your vessel in IVA.
 
-Right-click to toggle mouse look.  You can left-click on hatch handles and seat buckles to interact with them.
+Right-click to toggle mouse look.  You can left-click on hatch handles and seat buckles to interact with them.  Left-clicking handrails while seated will also unbuckle.
 
 These can be customised by editing FreeIva\settings.cfg.
 
