@@ -216,7 +216,7 @@ PROP
 
 Name | Type | Default | Notes
 ---- | ---- | --------| -----
-transformName | string (transform name) | | The name of the transform that contains a collider for the user to click.  This may be baked into the module or procedurally generated (see below).
+transformName | string (transform name) | | The name of the transform that contains a collider for the user to click.  This may be baked into the model or procedurally generated (see below).
 
 ## Collider
 
