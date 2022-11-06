@@ -8,6 +8,7 @@
   * [FreeIvaHatch](#freeivahatch)
     + [PropHatchConfig](#prophatchconfig)
   * [PropBuckleButton](#propbucklebutton)
+    + [Collider] (#collider)
 
 # ModuleFreeIva
 
@@ -190,119 +191,42 @@ hideDoorWhenConnected | boolean | false | If true, this hatch will automatically
 cutoutTargetTransformName | string (transform name) | | If not empty, specifies the name of a mesh inside the internal model to cut out using this prop's `cutoutTransformName` as a cutting tool.
 HideWhenOpen | | | Specifies transforms in the internal model that should be hidden when the hatch is opened.  The position must be included to disambiguate potential transforms of the same name.
 
-OLD STUFF BELOW HERE
+# PropBuckleButton
 
-- [InternalModuleFreeIva](#InternalModuleFreeIva)
-  * [depthMask](#depthmask)
-- [ModuleFreeIva](#modulefreeiva)
-  * [InternalCollider](#internalcollider)
-  * [Hatch](#hatch)
-    + [HideWhenOpen](#hidewhenopen)
-    + [InternalCollider](#internalcollider-1)
-  * [PropHatch](#prophatch)
-  * [HideInternalMesh](#hideinternalmesh)
+This is an internal module that can be placed inside a prop to make it clickable for interacting with seats.  Clicking a buckle button while seated will unbuckle, and clicking one while unbuckled will enter a seat within a certain range of the buckle button.
 
-# PropHatchAnimated
-This internal module is currently the best method of implementing a hatch. These support custom user interaction, animations for unlocking and opening, sounds and depth masks. For example, a player could click on a lever to unlock the hatch, with the lever animating to the unlocked position. The player could then click on a handle to open the hatch, with the hatch animating to the open position. The player could then do the reverse to close and lock the hatch.
-This should be added to the CFG file of the PROP that contains the hatch, e.g.
 ```
 PROP
 {
-  /* ... */
 	MODULE
 	{
-		name = PropHatchAnimated
-		openAnimationName = openHatch
-		unlockAnimationName = unlockHatch
-		unlockTriggerTransform = hatchWheel
-		openTriggerTransform = hatchHandle
-		animationStartsOpened = false
-		invertOpenState = false
-		animationStartsUnlocked = false
-		invertLockedState = true
-		depthMask
+		name = PropBuckleButton
+		transformName = ExtHandle6
+		Collider
 		{
-			position = 0, 0, 0.835
-			scale = 0.512, 1, 0.512
-			rotation = 270, 0, 0
+			shape = Capsule
+			center = 0,0,0
+			radius = 0.01
+			height = 0.26
+			axis = Y
 		}
 	}
-  /* ... */
 }
 ```
 
-Name | Type | Notes
----- | ---- | ----
-openAnimationName | string | Animation that is triggered when the player opens the hatch. The hatch door collider should be moved by this. On closing the hatch, the animation is played in reverse.
-animationStartsOpened | bool | Whether the starting point of the open animation should be reversed.
-openTriggerTransform | string | The name of the trigger collider that the player should click on to trigger the hatch to be opened.
-HatchOpenSoundFile | string | The filename and path from the GameData directory to a sound that should be played when the hatch is opening, e.g. "FreeIva/Sounds/HatchOpen". This should not include the file extension. Optional.
-HatchCloseSoundFile | string | The filename and path from the GameData directory to a sound that should be played when the hatch is closing, e.g. "FreeIva/Sounds/HatchClose". This should not include the file extension. Optional.
-unlockAnimationName | string | Animation that is triggered when the player unlocks the hatch. Optional. On locking the hatch, the animation is played in reverse.
-unlockTriggerTransform | string | The name of the trigger collider that the player should click on to trigger the unlock animation to be played.
-animationStartsUnlocked | bool | Whether the starting point of the unlock animation should be reversed.
-invertOpenState | bool | Set this to true if the open state of the hatch doesn't match the animation to invert it.
-invertLockedState | bool | Set this to true if the locked state of the hatch doesn't match the animation to invert it.
-depthMask |  | See below.
+Name | Type | Default | Notes
+---- | ---- | --------| -----
+transformName | string (transform name) | | The name of the transform that contains a collider for the user to click.  This may be baked into the module or procedurally generated (see below).
 
-## depthMask
-A circular depth mask that can be placed to put a visual hole in an IVA for when the hatch is open, to allow seeing out of the IVA.
-This is only required when the IVA mesh doesn't already have a hole for the hatch.
-Name | Type | Notes
----- | ---- | ----
-position | Vector3 | Local (i.e. attached to the IVA space) X Y Z position within the IVA to locate the depth mask.
-scale | Vector3 | Local X Y Z scaling factor used to size the depth mask, with 1,1,1 being the standard.
-rotation | Vector3 | Local X Y Z euler angle rotation for the depth mask, e.g. 0, 90, 180
+## Collider
 
+Generates a collider on the named transform.
 
-# ModuleFreeIva
-Part module to set up parts for Free IVA. It can contain the sub modules below.
-
-## InternalCollider
-A collider used when in IVA, e.g. for floors and walls within a IVA space.
-Name | Type | Notes
----- | ---- | ----
-name | string | Free text label used to aid in modding.
-type | UnityEngine.PrimitiveType | Shoud normally be Cube, but supports Sphere, Capsule, Cylinder, Cube, Plane and Quad.
-scale | Vector3 | Local X Y Z scaling factor used to size the collider, with 1,1,1 being the standard.
-rotation | Vector3 | Local X Y Z euler angle rotation for the collider, e.g. 0, 90, 180
-
-## Hatch
-A basic mask-based hole that can be opened or closed (enabled or disabled) for use when the IVA mesh can't otherwise be edited.
-Name | Type | Notes
----- | ---- | ----
-attachNodeId | string | Used to determine the attached part and allow visibility into it if it also has an opened hatch.
-position | Vector3 | 
-scale | Vector3 | 
-rotation | Vector3 | 
-HideWhenOpen | | See below.
-InternalCollider | | See below.
-
-### HideWhenOpen
-Hides a mesh when the hatch is open and unhides when the hatch is closed, e.g. a handle on the hatch.
-Name | Type | Notes
----- | ---- | ----
-name | string | The name of the mesh to be hidden.
-
-### InternalCollider
-Same as the higher-level InternalCollider above, but is disabled when the hatch is opened and reenabled when it is closed.
-alwaysVisible | bool | Whether to show the collider in game, as an untextured object. Can be used to fill gaps, e.g. between parts when hatches are open.
-
-## PropHatch
-A hatch that uses one or more props to show the hatch being open or closed.
-Name | Type | Notes
----- | ---- | ----
-propIndex | int | The index of the closed hatch prop in the part. Mandatory.
-closedPropName | string | The name of the prop which shows the hatch as closed.
-openPropName | string | The name of the prop which shows the hatch as open, e.g. an emtpty door frame. Optional.
-attachNodeId | string | Used to determine the attached part and allow visibility into it if it also has an opened hatch.
-position | Vector3 | 
-scale | Vector3 | 
-rotation | Vector3 | 
-HatchOpenSoundFile | | See above. 
-HatchCloseSoundFile | | See above. 
-HideWhenOpen | | See above.
-InternalCollider | | See above.
-
-
-
+Name | Type | Default | Notes
+---- | ---- | --------| -----
+shape | string (Capsule, Box, Sphere) | | Determines the shape of the collider
+center | Vector3 | | The center of the collider
+radius | float | | Capsule and Sphere only
+height | float | | Capsule only
+axis | string (X, Y, Z) | | Capsule only
+dimensions | Vector3 | | Box only
