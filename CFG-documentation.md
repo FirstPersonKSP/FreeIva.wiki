@@ -8,7 +8,7 @@
   * [FreeIvaHatch](#freeivahatch)
     + [PropHatchConfig](#prophatchconfig)
   * [PropBuckleButton](#propbucklebutton)
-    + [Collider] (#collider)
+    + [Collider](#collider)
 
 # ModuleFreeIva
 
