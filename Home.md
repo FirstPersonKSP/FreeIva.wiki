@@ -5,5 +5,5 @@ Welcome to the FreeIva wiki!
 * [[Controls|Controls]]
 
 # For Modders
-* [[Getting Started|getting-started]]
+* [[Configuring Parts|configuring-a-part-for-freeiva]]
 * [[CFG Documentation|cfg-documentation]]
