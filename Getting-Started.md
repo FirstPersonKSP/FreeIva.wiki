@@ -1,6 +1,0 @@
-Checklist for setting up a part for use with Free IVA:
-- [X] Hatches are modelled separately to the IVA mesh. These can be meshes or props, and can contain animations and interactive triggers, e.g. clicking a handle to swing the hatch open.
-- [X] IVA mesh has holes modelled to see out of when the hatches are open. These should include the door frame running from the IVA to where it meets the external part. The door frame can be a separate mesh or prop that is unhidden when the hatch is open.
-- [X] IVA has colliders on the InternalSpace layer (20). The entire IVA should be enclosed in colliders to prevent players from falling out of the part. Hatch parts can have moveable colliders, or can be set up to disable the collider when the hatch is open.
-- [X] IVA has a mask mesh hiding non-transparent walls from being seen through from the outside. This is similar to the stock cutaway view, but without the actual cutaway. Only windows and hatches should be transparent here.
-- [X] Mask mesh for hatches. When this is enabled, only the external part mesh will be seen. When it is disabled, the player can see into the part while outside it, through the hatch hole in the previous step.
