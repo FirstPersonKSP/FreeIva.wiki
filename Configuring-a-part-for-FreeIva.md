@@ -14,4 +14,4 @@
 * Place hatch props as usual.
 * Add a `ModuleFreeIva` to the `PART` and `InternalModuleFreeIva` to the `INTERNAL`
 * Set the `shellColliderName` in the `InternalModuleFreeIva` to the name of your `MeshCollider` shell.
-* Add `PropHatchConfig` modules to each hatch `PROP` in the `INTERNAL` and configure the airlock name and attach node name
+* Add `HatchConfig` modules to each hatch `PROP` in the `INTERNAL` and configure the airlock name and attach node name
