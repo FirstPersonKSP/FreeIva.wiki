@@ -6,7 +6,7 @@
   * [HideInternalMesh](#hideinternalmesh)
 - Prop Modules
   * [FreeIvaHatch](#freeivahatch)
-    + [PropHatchConfig](#prophatchconfig)
+    + [HatchConfig](#hatchconfig)
   * [PropBuckleButton](#propbucklebutton)
     + [Collider](#collider)
 
@@ -153,9 +153,9 @@ hatchCloseSoundFile | string (sound path) | FreeIva/Sounds/HatchClose | The soun
 handleTransformName | string (transform name) | | The name of a collider that can be clicked to open or close the hatch.
 doorTransformName | string (transform name) | | The name of the transform that represents the door part of the hatch.  This transform and all of its children will be deactivated when the hatch is open and reactivated when it is closed.
 tubeTransformName | string (transform name) | | The name of a transform that contains the tube geometry for the hatch.  Tubes are used to connect hatches that have separation between them.  Often a hatch is placed some distance on the "inside" of where the part's attachment node is.  To prevent a kerbal from slipping or seeing out of that gap between the hatches, the tube is scaled to reach from the hatch to the attachment node.  Tubes should start at Y=0 and extend to Y=-1 in order to be scaled propery.  They should be surrounded by colliders and have a flange on the bottom side so that there is no gap if they meet a larger tube.  ![image](https://user-images.githubusercontent.com/9804078/200186386-30b1e332-7f60-4071-aa5d-9e96611d2dde.png)
-cutoutTransformName | string (transform name) | | If not empty, specifies a mesh in the prop's model to use to cut out geometry from the internal shell.  Must be configured per prop placement (see [PropHatchConfig](#prophatchconfig) below).  This mesh is removed regardless if it was used for cutting.
+cutoutTransformName | string (transform name) | | If not empty, specifies a mesh in the prop's model to use to cut out geometry from the internal shell.  Must be configured per prop placement (see [HatchConfig](#hatchconfig) below).  This mesh is removed regardless if it was used for cutting.
 
-## PropHatchConfig
+## HatchConfig
 
 This node can be placed inside `PROP` nodes inside `INTERNAL` nodes (i.e. per *placement* of a prop) to configure aspects of that hatch.
 
@@ -166,7 +166,7 @@ INTERNAL
     {
         MODULE
         {
-            name = PropHatchConfig
+            name = HatchConfig
             attachNodeId = top
             airlockName = airlock
             tubeExtent = 2
