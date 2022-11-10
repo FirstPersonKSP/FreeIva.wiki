@@ -16,6 +16,6 @@ Q | Roll counterclockwise (when in low gravity) | RollCCWKey
 E | Roll clockwise (when in low gravity) | RollCWKey
 Left Shift | Move upwards | UpKey
 Ctrl | Move downwards | DownKey
-F | Open or close a hatch that you're looking at
+F | Open or close a hatch that you're looking at | OpenHatchKey
 
 This uses the Unity standard names, so if you want to use buttons on joysticks, mice or other hardware, see here for the list of correct names: http://docs.unity3d.com/ScriptReference/KeyCode.html
