@@ -2,7 +2,7 @@ When in a flight scene with a craft containing Kerbals, press C to switch to the
 
 Right-click to toggle mouse look.  You can left-click on hatch handles and seat buckles to interact with them.  Left-clicking handrails while seated will also unbuckle.
 
-These can be customised by editing FreeIva\settings.cfg.
+These can be customised by editing `GameData\FreeIva\settings.cfg`.
 
 Keys | Action | Setting Name
 ---- | ---- | ----
