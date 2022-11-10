@@ -9,4 +9,4 @@ Welcome to the FreeIva wiki!
 * [[CFG Documentation|cfg-documentation]]
 
 # For Contributors
-* [[Development Setup|dev-setup]]
+* [[Development Setup]]
