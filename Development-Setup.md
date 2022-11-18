@@ -3,7 +3,7 @@
    1. In the Solution Explorer, right-click on the FreeIva project and select Properties.
    1. In the Properties window, select the Reference Paths tab.
    1. Browse to the install folder, i.e. the folder that contains KSP_x64.exe.
-   1. Click Add Folder, making sure that the path has the trailing '\' character, e.g. `C:\Games\Kerbal Space Program\`
+   1. Click Add Folder, making sure that the path has the trailing '\\' character, e.g. `C:\Games\Kerbal Space Program\`
 1. You should now be able to build FreeIva and copy the FreeIva.dll on top of an existing FreeIva install to update it.
 1. Instead of copying the dll each time, set up a junction to automatically mirror your development folder to the GameData folder.
    1. Delete your current install of FreeIva from the KSP\GameData folder.
