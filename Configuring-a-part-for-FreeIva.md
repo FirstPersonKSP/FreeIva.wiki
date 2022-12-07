@@ -10,7 +10,7 @@
 
 # All parts
 
-* Create a low-res shell of the internal mesh and give it a `MeshCollider` on layer 16.  The normals should be facing inwards.  Make sure to leave holes for hatches.  This shell (and any other colliders that should block kerbals) should be on layer 16.
+* Create a low-res shell of the internal mesh and give it a `MeshCollider`.  The normals should be facing inwards.  Make sure to leave holes for hatches.  This shell (and any other colliders that should block kerbals) should be on layer 16.
 * Place hatch props as usual.
 * Add a `ModuleFreeIva` to the `PART` and `InternalModuleFreeIva` to the `INTERNAL`
 * Set the `shellColliderName` in the `InternalModuleFreeIva` to the name of your `MeshCollider` shell.
