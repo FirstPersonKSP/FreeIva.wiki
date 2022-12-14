@@ -2,6 +2,10 @@ When in a flight scene with a craft containing Kerbals, press C to switch to the
 
 Right-click to toggle mouse look.  You can left-click on hatch handles and seat buckles to interact with them.  Left-clicking handrails while seated will also unbuckle.
 
+In a centrifuge, press the Jump key while touching a railing or ladder in the rotating section to enter artificial gravity mode.
+
+Alt-G will toggle gravity if you get stuck.
+
 These can be customised by editing `GameData\FreeIva\settings.cfg`.
 
 Keys | Action | Setting Name
@@ -11,6 +15,7 @@ W | Move forward | ForwardKey
 S | Move backward | BackwardKey
 A | Strafe left | LeftKey
 D | Strafe right | RightKey
+X | Toggle Crouch | CrouchKey
 Space | Jump | JumpKey
 Q | Roll counterclockwise (when in low gravity) | RollCCWKey
 E | Roll clockwise (when in low gravity) | RollCWKey
