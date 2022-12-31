@@ -15,3 +15,4 @@
 * Add a `ModuleFreeIva` to the `PART` and `InternalModuleFreeIva` to the `INTERNAL`
 * Set the `shellColliderName` in the `InternalModuleFreeIva` to the name of your `MeshCollider` shell.
 * Add `HatchConfig` modules to each hatch `PROP` in the `INTERNAL` and configure the airlock name and attach node name
+* If the internal model has windows, make sure they are using one of the KSP alpha shaders OR create a depth mask around the windows (normals inwards) using the `DepthMask` shader and specify its name with `internalDepthMaskName` in the `InternalModuleFreeIva`.  If there are transparent objects in the IVA that *aren't* windows, use the `windowName` field to specify which ones are windows OR use the internal depth mask method.
