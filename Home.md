@@ -10,6 +10,7 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [Planetside Exploration Technologies](https://forum.kerbalspaceprogram.com/index.php?/topic/201439-112x-bg-planetside-exploration-technologies-surface-bases-nasa-mmsev-wind-turbines-more-v102/)
 * [Stockalike Station Parts Expansion Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-112-stockalike-station-parts-redux-june-12-2022/)
 * [Buffalo 2](https://forum.kerbalspaceprogram.com/index.php?/topic/206638-buffalo-2-modular-space-exploration-vehicle/)
+* [Kerbal Planetary Base Systems](https://forum.kerbalspaceprogram.com/index.php?/topic/133606-112x-kerbal-planetary-base-systems-v1615-28-april-2022/)
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
 
