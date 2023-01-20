@@ -2,19 +2,30 @@ Welcome to the FreeIva wiki!
 
 For support, please visit [the forum thread](https://forum.kerbalspaceprogram.com/index.php?/topic/210548-112-freeiva/#comment-4197449) or [discord channel](https://discord.gg/vBDzZAq3AF).  Always post your ksp.log when asking for help.
 
+# Dependencies
+
+* ModuleManager is required.
+* B9PartSwitch is recommended for passable variants of some of the stock parts.
+* Reviva is recommended for even more passable variants of some stock and modded parts.
+* RasterPropMonitor and ASET props are recommended for the stock inline docking ports.
+
 # Compatibility
 
 FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move around.  However unless the parts have colliders and hatches set up, you may drift off into space or fall through the ground and your experience will be subpar.  The following sets of parts have full support:
 
-* All stock and DLC parts
-* [Planetside Exploration Technologies](https://forum.kerbalspaceprogram.com/index.php?/topic/201439-112x-bg-planetside-exploration-technologies-surface-bases-nasa-mmsev-wind-turbines-more-v102/)
+* All stock and DLC crewed parts and many adaptors
+* [Planetside Exploration Technologies](https://forum.kerbalspaceprogram.com/index.php?/topic/201439-112x-bg-planetside-exploration-technologies-surface-bases-nasa-mmsev-wind-turbines-more-v102/). Reviva is recommended.
 * [Stockalike Station Parts Expansion Redux](https://forum.kerbalspaceprogram.com/index.php?/topic/170211-112-stockalike-station-parts-redux-june-12-2022/)
 * [Buffalo 2](https://forum.kerbalspaceprogram.com/index.php?/topic/206638-buffalo-2-modular-space-exploration-vehicle/)
-* [Kerbal Planetary Base Systems](https://forum.kerbalspaceprogram.com/index.php?/topic/133606-112x-kerbal-planetary-base-systems-v1615-28-april-2022/)
+* [Kerbal Planetary Base Systems](https://forum.kerbalspaceprogram.com/index.php?/topic/133606-112x-kerbal-planetary-base-systems-v1615-28-april-2022/) - Requires HabTech Props
 * Modded mk3 cockpits: [KermanTech](https://forum.kerbalspaceprogram.com/index.php?/topic/157366-131kermantech-mk3-iva/), [Ultimate Shuttle IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/174898-14x-ultimate-shuttle-iva-10-woop-woop/), and [Mk3 Shuttle Mid-Deck](https://forum.kerbalspaceprogram.com/index.php?/topic/158386-13-mk3-shuttle-mid-deck-iva/)
 * [Extra Docking Ports](https://forum.kerbalspaceprogram.com/index.php?/topic/206349-112x-extra-docking-ports-docking-ports-with-parachute-attachment-points-and-1875m-docking-port-version-130-bug-fixes/)
 * [SDHI Service Module System](https://forum.kerbalspaceprogram.com/index.php?/topic/48073-110x-sdhi-service-module-system-v404-11-october-2020/)
 * [Kerbalism](https://forum.kerbalspaceprogram.com/index.php?/topic/190382-15-110-kerbalism-311/)
+* [Mk2 Expansion ](https://forum.kerbalspaceprogram.com/index.php?/topic/109145-112x-mk2-expansion-v191-update-10521/). Reviva is recommended.
+* [Mk3 Expansion](https://forum.kerbalspaceprogram.com/index.php?/topic/109401-mk3-expansion-ksp-112x-version-16-10521/).  Reviva is recommended.
+* [Near Future Spacecraft](https://spacedock.info/mod/708/Near%20Future%20Spacecraft), including [Vexarp](https://forum.kerbalspaceprogram.com/index.php?/topic/203242-vexarp-iva-rpmmas-ivas-for-nfspacecraft-061/) IVA layouts.
+* More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
 
