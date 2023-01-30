@@ -25,6 +25,11 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [Mk2 Expansion ](https://forum.kerbalspaceprogram.com/index.php?/topic/109145-112x-mk2-expansion-v191-update-10521/). Reviva is recommended.
 * [Mk3 Expansion](https://forum.kerbalspaceprogram.com/index.php?/topic/109401-mk3-expansion-ksp-112x-version-16-10521/).  Reviva is recommended.
 * [Near Future Spacecraft](https://spacedock.info/mod/708/Near%20Future%20Spacecraft), including [Vexarp](https://forum.kerbalspaceprogram.com/index.php?/topic/203242-vexarp-iva-rpmmas-ivas-for-nfspacecraft-061/) IVA layouts.
+- [Artemis Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/209546-112x-artemis-construction-kit-stockalike-orion-sls-v140-lockheed-lander/)
+- [Shuttle Orbiter Construction Kit](https://forum.kerbalspaceprogram.com/index.php?/topic/186023-112x-shuttle-orbiter-construction-kit-stockalike-space-shuttle-orbiter-tubes-v118/)
+- [Mark IV Spaceplane System](https://forum.kerbalspaceprogram.com/index.php?/topic/91713-110x-mark-iv-spaceplane-system-august-3/). Reviva is recommended for support in adapter parts.
+- [B9 Aerospace](https://forum.kerbalspaceprogram.com/index.php?/topic/155491-18x-b9-aerospace-release-660-feb-5-2020/)
+
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
