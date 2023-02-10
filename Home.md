@@ -31,6 +31,7 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [B9 Aerospace](https://forum.kerbalspaceprogram.com/index.php?/topic/155491-18x-b9-aerospace-release-660-feb-5-2020/)
 * [Universal Storage II](https://forum.kerbalspaceprogram.com/index.php?/topic/177385-universal-storage-ii-131-and-145-170/)
 * [ALCOR pod](https://forum.kerbalspaceprogram.com/index.php?/topic/50272-143alcoradvanced-landing-capsule-for-orbital-rendezvous-by-aset-08022017/) (yes it still works in 1.12!)
+* [ProbeControlRoom](https://forum.kerbalspaceprogram.com/index.php?/topic/211958-112x-probecontrolroom-recontrolled-adopted/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
