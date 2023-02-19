@@ -8,6 +8,7 @@ For support, please visit [the forum thread](https://forum.kerbalspaceprogram.co
 * B9PartSwitch is recommended for passable variants of some of the stock parts.
 * Reviva is recommended for even more passable variants of some stock and modded parts.
 * RasterPropMonitor and ASET props are recommended for the stock inline docking ports.
+* CommunityCategoryKit is recommended to see all FreeIVA-supported parts at once.  You can also type "freeiva" into the stock search box, but may get some false positives.
 
 # Compatibility
 
@@ -32,7 +33,7 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [Universal Storage II](https://forum.kerbalspaceprogram.com/index.php?/topic/177385-universal-storage-ii-131-and-145-170/)
 * [ALCOR pod](https://forum.kerbalspaceprogram.com/index.php?/topic/50272-143alcoradvanced-landing-capsule-for-orbital-rendezvous-by-aset-08022017/) (yes it still works in 1.12!)
 * [ProbeControlRoom](https://forum.kerbalspaceprogram.com/index.php?/topic/211958-112x-probecontrolroom-recontrolled-adopted/)
-* [HabTech2](https://forum.kerbalspaceprogram.com/index.php?/topic/133501-112x-habtech2-stockalike-iss-parts-026/) - note these IVAs are not released yet
+* [HabTech2](https://forum.kerbalspaceprogram.com/index.php?/topic/133501-112x-habtech2-stockalike-iss-parts-026/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
