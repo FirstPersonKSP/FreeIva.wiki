@@ -34,6 +34,8 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [ALCOR pod](https://forum.kerbalspaceprogram.com/index.php?/topic/50272-143alcoradvanced-landing-capsule-for-orbital-rendezvous-by-aset-08022017/) (yes it still works in 1.12!)
 * [ProbeControlRoom](https://forum.kerbalspaceprogram.com/index.php?/topic/211958-112x-probecontrolroom-recontrolled-adopted/)
 * [HabTech2](https://forum.kerbalspaceprogram.com/index.php?/topic/133501-112x-habtech2-stockalike-iss-parts-026/)
+* [Feline Utility Rover](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-112x-feline-utility-rovers-v134-28-april-2022/)
+* [Tantares](https://forum.kerbalspaceprogram.com/index.php?/topic/73686-112x-tantares-stockalike-soyuz-and-mir-150872022tsyklon/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
