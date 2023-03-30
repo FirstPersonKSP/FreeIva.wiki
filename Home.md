@@ -36,6 +36,7 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [HabTech2](https://forum.kerbalspaceprogram.com/index.php?/topic/133501-112x-habtech2-stockalike-iss-parts-026/)
 * [Feline Utility Rover](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-112x-feline-utility-rovers-v134-28-april-2022/)
 * [Tantares](https://forum.kerbalspaceprogram.com/index.php?/topic/73686-112x-tantares-stockalike-soyuz-and-mir-150872022tsyklon/)
+* [Starship Expansion Project](https://forum.kerbalspaceprogram.com/index.php?/topic/206555-112x-starship-expansion-project-sep-v202-march-13th-2023/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
