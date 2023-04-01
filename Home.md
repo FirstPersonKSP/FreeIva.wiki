@@ -37,6 +37,12 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [Feline Utility Rover](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-112x-feline-utility-rovers-v134-28-april-2022/)
 * [Tantares](https://forum.kerbalspaceprogram.com/index.php?/topic/73686-112x-tantares-stockalike-soyuz-and-mir-150872022tsyklon/)
 * [Starship Expansion Project](https://forum.kerbalspaceprogram.com/index.php?/topic/206555-112x-starship-expansion-project-sep-v202-march-13th-2023/)
+* [KNES](https://forum.kerbalspaceprogram.com/index.php?/topic/164035-1123-knes-199/)
+* [Mk3 Mini Expansion](https://forum.kerbalspaceprogram.com/index.php?/topic/144013-113-mk3-mini-expansion/)
+* [Starilex's mk1pod Needle IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/209466-1123-starilex-intra-vehicular-solutions-mki-pod-needle/)
+* [SABS IVAs](https://forum.kerbalspaceprogram.com/index.php?/topic/189891-sabs_iva-mas-enabled-iva-configs-for-stock-command-modules/)
+* [ReStockPlus](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-1123-restock-revamping-ksps-art-feb-25/)
+* Preliminary support for [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1125-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1120-%D0%BF%D0%B5%D1%81%D0%BE%D0%BA-13jan2023/).  Note this must be installed manually on top of your BDB install, replacing any files as necessary.  Eventually this will be included in BDB itself (but probably not anytime soon).
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
