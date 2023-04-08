@@ -43,6 +43,11 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [SABS IVAs](https://forum.kerbalspaceprogram.com/index.php?/topic/189891-sabs_iva-mas-enabled-iva-configs-for-stock-command-modules/)
 * [ReStockPlus](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-1123-restock-revamping-ksps-art-feb-25/)
 * Preliminary support for [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1125-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1120-%D0%BF%D0%B5%D1%81%D0%BE%D0%BA-13jan2023/).  Note this must be installed manually on top of your BDB install, replacing any files as necessary.  Eventually this will be included in BDB itself (but probably not anytime soon).
+* [NeistAir](https://forum.kerbalspaceprogram.com/index.php?/topic/208435-neistair-reupdated-updated-by-kerbmario-112x/)
+* [AirplanePlus](http://forum.kerbalspaceprogram.com/index.php?/topic/140262-112-airplane-plus-hiring-prop-config-maker/)
+* [SXT](http://forum.kerbalspaceprogram.com/index.php?/topic/151129-12-sxt-continued-beta/)
+* [Kerbonov](https://forum.kerbalspaceprogram.com/index.php?/topic/179841-14x-kerbonov-kn-2-cockpit-module-continued/)
+* [Warbirds Cockpits](https://forum.kerbalspaceprogram.com/index.php?/topic/160720-wip131-warbird-cockpits-03pre-mk1-capsule-mk1-inline-cockpit-mk2-inline-cockpit/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
