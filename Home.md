@@ -48,6 +48,7 @@ FreeIVA will "work" with any modded IVAs - you'll be able to unbuckle and move a
 * [SXT](http://forum.kerbalspaceprogram.com/index.php?/topic/151129-12-sxt-continued-beta/)
 * [Kerbonov](https://forum.kerbalspaceprogram.com/index.php?/topic/179841-14x-kerbonov-kn-2-cockpit-module-continued/)
 * [Warbirds Cockpits](https://forum.kerbalspaceprogram.com/index.php?/topic/160720-wip131-warbird-cockpits-03pre-mk1-capsule-mk1-inline-cockpit-mk2-inline-cockpit/)
+* [OPT](https://forum.kerbalspaceprogram.com/index.php?/topic/196187-191-opt-spaceplane-continued-311-mar-06-2021/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
