@@ -42,7 +42,7 @@ The following sets of parts have full support:
 * [Starilex's mk1pod Needle IVA](https://forum.kerbalspaceprogram.com/index.php?/topic/209466-1123-starilex-intra-vehicular-solutions-mki-pod-needle/)
 * [SABS IVAs](https://forum.kerbalspaceprogram.com/index.php?/topic/189891-sabs_iva-mas-enabled-iva-configs-for-stock-command-modules/)
 * [ReStockPlus](https://forum.kerbalspaceprogram.com/index.php?/topic/182679-1123-restock-revamping-ksps-art-feb-25/)
-* [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1125-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1120-%D0%BF%D0%B5%D1%81%D0%BE%D0%BA-13jan2023/).  Installation instructions are (here)[https://github.com/pizzaoverhead/FreeIva/wiki/Installation#bluedog-design-bureau].
+* [Bluedog Design Bureau](https://forum.kerbalspaceprogram.com/index.php?/topic/122020-1125-bluedog-design-bureau-stockalike-saturn-apollo-and-more-v1120-%D0%BF%D0%B5%D1%81%D0%BE%D0%BA-13jan2023/).  Installation instructions are [here](https://github.com/pizzaoverhead/FreeIva/wiki/Installation#bluedog-design-bureau).
 * [NeistAir](https://forum.kerbalspaceprogram.com/index.php?/topic/208435-neistair-reupdated-updated-by-kerbmario-112x/)
 * [AirplanePlus](http://forum.kerbalspaceprogram.com/index.php?/topic/140262-112-airplane-plus-hiring-prop-config-maker/)
 * [SXT](http://forum.kerbalspaceprogram.com/index.php?/topic/151129-12-sxt-continued-beta/)
