@@ -4,5 +4,13 @@
 
 Afterwards, you should have a GameData folder that contains a FreeIva folder and a ModuleManager file.
 
+## Bluedog Design Bureau
+
+There is preliminary support for BDB which will eventually be a part of BDB itself.  To install it:
+
+1. Install FreeIVA and BDB normally.
+2. Download the BDB zip file from the latest FreeIVA release page
+3. Extract the Bluedog_DB folder into your GameData folder (on top of the existing one) and overwrite any files with the same name.
+
 # Uninstalling
 Delete the FreeIva directory inside GameData.
