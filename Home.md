@@ -52,6 +52,12 @@ The following sets of parts have full support:
 * [Near Future Construction](https://forum.kerbalspaceprogram.com/index.php?/topic/155465-most-112x-near-future-technologies-august-26/)
 * [Cold War Aerospace](https://forum.kerbalspaceprogram.com/index.php?/topic/196992-112x-coldwaraerospace/)
 * [Tundra Exploration](https://forum.kerbalspaceprogram.com/index.php?/topic/166915-112x-tundra-exploration-v610-november-3rd-restockalike-spacex-falcon-9-crew-dragon-xl/)
+* [Prakasa Aeroworks](https://forum.kerbalspaceprogram.com/topic/205353-112x-prakasa-aeroworks-pods-and-more-updated/)
+* [Exploration Rover System](https://forum.kerbalspaceprogram.com/topic/206952-112x-exploration-rover-system-by-aset/)
+* [Keridian Dynamics](https://forum.kerbalspaceprogram.com/topic/202945-keridian-dynamics-kdva/)
+* [The Martian](https://forum.kerbalspaceprogram.com/topic/192563-11012-the-martian-for-ksp-mav-release/)
+* [Malemute Rover](https://forum.kerbalspaceprogram.com/topic/139668-112x-the-malemute-rover/)
+* [Coriolis Space Systems](https://forum.kerbalspaceprogram.com/topic/201908-112x-bg-coriolis-space-systems-extendable-tethers-more-based-on-the-movie-stowaway-v101/)
 * More coming soon!
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
