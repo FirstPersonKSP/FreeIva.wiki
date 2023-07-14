@@ -9,7 +9,7 @@ Afterwards, you should have a GameData folder that contains a FreeIva folder and
 There is preliminary support for BDB which will eventually be a part of BDB itself.  To install it:
 
 1. Install FreeIVA and BDB normally.
-2. Download the BDB zip file from the latest FreeIVA release page
+2. Download the BDB zip file: https://github.com/pizzaoverhead/FreeIva/releases/download/0.2.15.2/FreeIva-BDB-v0.1.zip
 3. Extract the Bluedog_DB folder into your GameData folder (on top of the existing one) and overwrite any files with the same name.
 
 # Uninstalling
