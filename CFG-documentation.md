@@ -43,6 +43,35 @@ INTERNAL
 	{
 		name = InternalModuleFreeIva
 		shellColliderName = FreeIvaShell
+		internalDepthMaskName = depthMaskName
+		externalDepthMaskName = depthMaskName
+		externalDepthMaskFile = path/to/model
+		windowName = someWindowName
+
+		DisableCollider
+		{
+			colliderName = someCollider
+		}
+
+		Reparent
+		{
+			childTransformName = childName
+			parentTransformName = parentName
+			localPosition = 0,0,0
+			localRotation = 0,0,0 // quaternions also acceptable here
+			localScale = 1,1,1
+		}
+
+		DeleteInternalObject
+		{
+			objectName = someObject
+		}
+
+		Shadows
+		{
+			InteriorMain = TwoSided
+			Glass_TestTube = Off
+		}
 
 		Cut
 		{
@@ -62,6 +91,26 @@ INTERNAL
 Name | Type | Default | Notes
 ---- | ---- | --------| -----
 shellColliderName | string (transform name) | | If not empty, specifies a transform in the model that should be used as the collider shell for the internal space.  Every `MeshCollider` in that transform and its children will have `convex` set to false, allowing arbitrary meshes to be used as shells.  Colliders used for this purpose should have their layer set to 16.
+internalDepthMaskName | string (transform name) | | If not empty, specifies a transform in the model that will be activated when IVA mode is active and disabled when not in IVA mode.  See [Depth Masks](https://github.com/pizzaoverhead/FreeIva/wiki/Everything-you-never-wanted-to-know-about-depth-masks) for details.  FreeIva will emit a warning if an internal space is missing detectable window shaders or an internal depth mask; you can specify this field with an empty string to silence the warning if the part doesn't have any windows.
+externalDepthMaskName | string (transform name) | | Specifies the external depth mask transform (the one used when IVA overlay mode is on).  If not specified, FreeIva attempts to find this transform automatically by looking for meshes with the DepthMask shader.  Only a single gameobject and its children can be the external depth mask. Therefore if some mesh has the depth mask shader and its children have other non-depthmask shaders, a warning will be emitted and the depth mask won't work.  This transform will be deactivated when in IVA mode and activated when not in IVA mode.  See [Depth Masks](https://github.com/pizzaoverhead/FreeIva/wiki/Everything-you-never-wanted-to-know-about-depth-masks) for details.
+externalDepthMaskFile | string (model path) | | For internal spaces that have their external depth masks in a separate model file, use this to specify that the entire model file should be used as the external depth mask.  See [Depth Masks](https://github.com/pizzaoverhead/FreeIva/wiki/Everything-you-never-wanted-to-know-about-depth-masks) for details.
+windowName | string (transform name) | | See [Depth Masks](https://github.com/pizzaoverhead/FreeIva/wiki/Everything-you-never-wanted-to-know-about-depth-masks) for details.  This field can be specified multiple times.
+
+## DisableCollider
+
+Specifies a set of collider names to disable permanently.  The collider component is removed without removing the gameobject itself.  Both this node and the `colliderName` field can be specified multiple times.
+
+## Reparent
+
+Reparents a transform to somewhere else in the hierarchy.  The `localPosition`, `localRotation`, and `localScale` fields are optional.  If not specified then the object keeps its original transform.  The Reparent node can be specified multiple times.
+
+## DeleteInternalObject
+
+Specifies transform names to permanently remove from the internal space.  Both the `DeleteInternalObject` node and the `objectName` field can be specified multiple times.
+
+## Shadows
+
+Alters the shadow-casting properties of mesh renderers.  Possible shadow values are `Off`, `On`, `TwoSided`, `ShadowsOnly`.
 
 ## Cut
 
