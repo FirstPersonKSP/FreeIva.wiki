@@ -58,7 +58,7 @@ The following sets of parts have full support:
 * [The Martian](https://forum.kerbalspaceprogram.com/topic/192563-11012-the-martian-for-ksp-mav-release/)
 * [Malemute Rover](https://forum.kerbalspaceprogram.com/topic/139668-112x-the-malemute-rover/)
 * [Coriolis Space Systems](https://forum.kerbalspaceprogram.com/topic/201908-112x-bg-coriolis-space-systems-extendable-tethers-more-based-on-the-movie-stowaway-v101/)
-* More coming soon!
+* [More coming soon!](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support)
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
 
