@@ -60,6 +60,7 @@ The following sets of parts have full support:
 * [Coriolis Space Systems](https://forum.kerbalspaceprogram.com/topic/201908-112x-bg-coriolis-space-systems-extendable-tethers-more-based-on-the-movie-stowaway-v101/)
 * [Heisenberg Airships](https://forum.kerbalspaceprogram.com/topic/150702-minimum-ksp-1122-heisenberg-airships-part-pack/)
 * [DeepFreeze](https://forum.kerbalspaceprogram.com/topic/112328-112x-deepfreeze-v0310-12th-sep-2021/)
+* [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/topic/155465-most-112x-near-future-technologies-august-26/)
 * [More coming soon!](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support)
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
