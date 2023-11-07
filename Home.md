@@ -61,6 +61,10 @@ The following sets of parts have full support:
 * [Heisenberg Airships](https://forum.kerbalspaceprogram.com/topic/150702-minimum-ksp-1122-heisenberg-airships-part-pack/)
 * [DeepFreeze](https://forum.kerbalspaceprogram.com/topic/112328-112x-deepfreeze-v0310-12th-sep-2021/)
 * [Near Future Launch Vehicles](https://forum.kerbalspaceprogram.com/topic/155465-most-112x-near-future-technologies-august-26/)
+* [Lonesome Robots Collection](https://spacedock.info/mod/3019/The%20LonesomeRobots%20Collection)
+* [Pathfinder](https://forum.kerbalspaceprogram.com/topic/121397-min-ksp-1122-pathfinder-space-camping-geoscience/)
+* [RealChute](https://forum.kerbalspaceprogram.com/topic/52931-112x-realchute-parachute-systems-v1483-240121/)'s stack chute
+* [Cormorant Aeronology](https://forum.kerbalspaceprogram.com/topic/119951-1125-cormorant-aeronology-mk3-space-shuttle/)
 * [More coming soon!](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support)
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
