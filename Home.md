@@ -31,7 +31,7 @@ The following sets of parts have full support:
 * [Mark IV Spaceplane System](https://forum.kerbalspaceprogram.com/index.php?/topic/91713-110x-mark-iv-spaceplane-system-august-3/). Reviva is recommended for support in adapter parts.
 * [B9 Aerospace](https://forum.kerbalspaceprogram.com/index.php?/topic/155491-18x-b9-aerospace-release-660-feb-5-2020/)
 * [Universal Storage II](https://forum.kerbalspaceprogram.com/index.php?/topic/177385-universal-storage-ii-131-and-145-170/)
-* [ALCOR pod](https://forum.kerbalspaceprogram.com/index.php?/topic/50272-143alcoradvanced-landing-capsule-for-orbital-rendezvous-by-aset-08022017/) (yes it still works in 1.12!)
+* [ALCOR pod](https://forum.kerbalspaceprogram.com/topic/220718-112-alcor-pod-adopted/)
 * [ProbeControlRoom](https://forum.kerbalspaceprogram.com/index.php?/topic/211958-112x-probecontrolroom-recontrolled-adopted/)
 * [HabTech2](https://forum.kerbalspaceprogram.com/index.php?/topic/133501-112x-habtech2-stockalike-iss-parts-026/)
 * [Feline Utility Rover](https://forum.kerbalspaceprogram.com/index.php?/topic/155344-112x-feline-utility-rovers-v134-28-april-2022/)
