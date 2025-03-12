@@ -65,6 +65,7 @@ The following sets of parts have full support:
 * [Pathfinder](https://forum.kerbalspaceprogram.com/topic/121397-min-ksp-1122-pathfinder-space-camping-geoscience/)
 * [RealChute](https://forum.kerbalspaceprogram.com/topic/52931-112x-realchute-parachute-systems-v1483-240121/)'s stack chute
 * [Cormorant Aeronology](https://forum.kerbalspaceprogram.com/topic/119951-1125-cormorant-aeronology-mk3-space-shuttle/)
+* [Simplex Station Habs](https://spacedock.info/mod/3644/SIMPLEX%20Station%20Parts%20Habs)
 * [More coming soon!](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support)
 
 Planned supported mods are listed [here](https://github.com/pizzaoverhead/FreeIva/labels/Mod%20Support).  If you'd like to see something that's not on the list, just let us know!
